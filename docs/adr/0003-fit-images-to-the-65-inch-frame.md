@@ -1,6 +1,6 @@
 # 0003: Fit images to the 65" Frame
 
-- Status: Target shape accepted. Crop rule proposed.
+- Status: Accepted
 - Date: 2026-12-22
 
 ## Context
@@ -18,7 +18,7 @@ Few artworks are exactly that shape. These counts come from the National Gallery
 
 "All works" includes prints, drawings and photographs of objects, many of which won't suit a wall. Some images may include a frame or background, which the data doesn't show.
 
-## Proposal
+## Decision
 
 - Save every image as a 3840 × 2160 JPEG.
 - Accept an image only if at most 10% of its area would be cropped.
@@ -30,6 +30,7 @@ Few artworks are exactly that shape. These counts come from the National Gallery
 - Most artworks are rejected, including nearly all portraits.
 - A centred crop can still cut something important, so crops need a quick look before loading.
 
-## Alternative
+## Alternatives considered
 
-Show the whole artwork with a mat around it. That loses nothing and opens up far more art, but the picture no longer fills the screen.
+- **Crop up to 20%.** More art qualifies, but more of each picture is cut off.
+- **Show the whole artwork with a mat around it.** That loses nothing and opens up far more art, but the picture no longer fills the screen.

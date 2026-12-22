@@ -14,6 +14,6 @@
 | **CC0** | A Creative Commons dedication that waives copyright. Several galleries use it for open-access images. |
 | **Aspect ratio** | Width divided by height. The Frame's is 16:9, about 1.78. |
 | **Crop loss** | The share of an image's area cut away to make it 16:9. An exact fit loses 0%. |
-| **Crop tolerance** | The largest crop loss the scraper will accept. |
+| **Crop tolerance** | The largest crop loss the scraper will accept: 10%. |
 | **Mat** | The border shown around an image in Art Mode. Samsung's Australian support page calls it a mount. |
 | **IIIF** | A standard web interface for requesting gallery images at a chosen size or crop. |
