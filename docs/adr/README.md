@@ -12,4 +12,4 @@ Each record covers one decision. **Accepted** means Matt has decided it. **Propo
 ## Open questions
 
 - **Where does it run?** A Mac run by hand, or something always on that refreshes the art on a schedule. The loader must be able to reach the TV on the home network.
-- **What year is the TV?** Loading relies on an unofficial interface, so it needs testing on the actual model.
+- **Does uploading work on this TV?** It is a 2025 model, and loading relies on an unofficial interface. See [0004](0004-load-over-the-local-network.md).

@@ -2,7 +2,7 @@
 
 | Term | Meaning |
 | --- | --- |
-| **The Frame** | Samsung's TV that shows art when it isn't in use. This project targets the 65" model. |
+| **The Frame** | Samsung's TV that shows art when it isn't in use. This project targets a 65" model from 2025. |
 | **Art Mode** | The Frame's setting for displaying still images as if they were framed pictures. |
 | **Scraper** | The part of this project that finds suitable artwork and downloads it. It never talks to the TV. |
 | **Loader** | The part of this project that puts downloaded images onto the TV. It never talks to a gallery. |
